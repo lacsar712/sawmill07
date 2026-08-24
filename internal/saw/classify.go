@@ -26,7 +26,11 @@ func ClassifyOutcome(err error) string {
 	if err == nil {
 		return "ok"
 	}
-	if err == ErrRetryable {
+	// Walk the wrap chain so a gateway Retryable fed through WrapRetryable
+	// (e.g. "outbound: sawmill retryable") still classifies as retry along
+	// the packaging chain. Using == here would disconnect Classify from the
+	// DCS path and surface every wrapped failure as terminal.
+	if errors.Is(err, ErrRetryable) {
 		return "retry"
 	}
 	return "terminal"

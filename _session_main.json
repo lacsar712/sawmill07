@@ -1,0 +1,12 @@
+﻿{
+    "tag":  "main",
+    "session_id":  "a60037a1-dad2-4b99-9ef6-57862a04ed70",
+    "jsonl":  "C:\\Users\\lacsa\\.claude\\projects\\D--go-data-claude-run-bug692-sawmill07-main\\a60037a1-dad2-4b99-9ef6-57862a04ed70.jsonl",
+    "exit_code":  {
+                      "value":  0,
+                      "PSComputerName":  "localhost",
+                      "RunspaceId":  "0d5c8b18-9d79-4624-9c09-f9a00fadf8a9",
+                      "PSShowComputerName":  false
+                  },
+    "out":  "D:\\go-data-claude-run\\bug692-sawmill07-main\\_claude_main.out.txt"
+}
